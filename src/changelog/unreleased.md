@@ -39,3 +39,7 @@ The migration guide could reference other migration examples in the current
 changelog entry.
 
 ## Unreleased
+
+### Fixed
+
+- On X11, keyboard grabs no longer report the window losing and regaining focus. A desktop briefly grabbing the keyboard, as it does for its volume keys, sent `Focused(false)` and `Focused(true)` along with synthetic key releases and an IME unfocus.
